@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PAC-MAN · Arcade</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="kicker">ARCADE // 1980</span>
+        <h1>PAC<span>-</span>MAN</h1>
+        <p>EAT EVERY DOT. DODGE FOUR GHOSTS.</p>
+      </div>
+      <div class="top-actions">
+        <button id="mute" type="button" aria-pressed="false">SOUND ON</button>
+        <button id="pause" type="button">PAUSE</button>
+        <button id="restart" type="button">RESTART</button>
+      </div>
+    </header>
+
+    <section class="hud" aria-label="Game status">
+      <div class="stat">
+        <span class="label">SCORE</span>
+        <strong id="score">000000</strong>
+      </div>
+      <div class="stat">
+        <span class="label">HIGH</span>
+        <strong id="high">000000</strong>
+      </div>
+      <div class="stat">
+        <span class="label">LEVEL</span>
+        <strong id="level">01</strong>
+      </div>
+      <div class="stat lives-stat">
+        <span class="label">LIVES</span>
+        <div id="lives" class="lives" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <main class="board-wrap">
+      <canvas id="game" width="448" height="496" aria-label="Pac-Man maze"></canvas>
+      <div id="overlay" class="overlay show">
+        <p class="overlay-kicker">INSERT COIN</p>
+        <h2 id="overlay-title">PAC-MAN</h2>
+        <p id="overlay-text">Eat every dot. Dodge four ghosts. Power pellets turn the tables.</p>
+        <button id="overlay-action" type="button" data-action="start">START GAME</button>
+      </div>
+      <div class="scanlines" aria-hidden="true"></div>
+    </main>
+
+    <section class="controls">
+      <div class="dpad" aria-label="Direction controls">
+        <button type="button" data-dir="up" aria-label="Up">▲</button>
+        <button type="button" data-dir="left" aria-label="Left">◀</button>
+        <span class="dpad-center">●</span>
+        <button type="button" data-dir="right" aria-label="Right">▶</button>
+        <button type="button" data-dir="down" aria-label="Down">▼</button>
+      </div>
+      <div class="control-copy">
+        <p><b>ARROWS / WASD</b> steer · <b>P</b> pause · <b>M</b> mute</p>
+        <p class="status" id="status">PRESS ENTER / TAP START</p>
+        <p class="tiny">Swipe the maze on touch screens. Power pellets make ghosts blue; eat them for 200 → 1600.</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>HIGH SCORE SAVED IN THIS BROWSER</span>
+      <span>FAN-MADE ARCADE PORT</span>
+    </footer>
+  </div>
+
+  <script src="./game.js"></script>
+</body>
+</html>
