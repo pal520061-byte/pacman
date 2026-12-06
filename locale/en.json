@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Pac-Man",
+    "description": "Adds a Pac-Man game panel to the left sidebar. Select Pac-Man and press Enter, or choose Start game, to play. Arrow keys or WASD steer through the maze; eat every dot to clear the level and avoid the four ghosts. Power pellets let you eat ghosts for a short time; P pauses, and the board pauses when you leave the panel. Arcade sound effects are generated in this browser and are on by default; the speaker button in the game header mutes them, and the choice is saved here. If the browser cannot play audio, that button is hidden and the game runs silently. The high score is kept in this browser for this DSH web address, never in the session or on another device. Nothing is sent anywhere.",
+    "detail": "docs/DETAIL.md"
+  }
+}

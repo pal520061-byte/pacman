@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-pacman
+      name: '@local/dsh-pacman'
