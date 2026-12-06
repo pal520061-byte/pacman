@@ -1,5 +1,9 @@
 # Pac-Man
 
+## Play in the browser
+
+https://pal520061-byte.github.io/pacman/
+
 ## Install
 
 From GitHub (web profile):
